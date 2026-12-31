@@ -1,0 +1,19 @@
+---
+# https://backstage.io/docs/features/software-catalog/descriptor-format#kind-user
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: zubayr-dev
+  annotations:
+    github.com/user-id: 'U_kgDOC-Kk8A'
+spec:
+  memberOf: [backstage-admin]
+---
+# https://backstage.io/docs/features/software-catalog/descriptor-format#kind-group
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: backstage-admin
+spec:
+  type: team
+  children: [zubayr-dev]
